@@ -221,3 +221,6 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+# ignore this private data
+data/private/real-wedding-guests.csv

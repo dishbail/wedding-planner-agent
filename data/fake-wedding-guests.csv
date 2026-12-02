@@ -1,0 +1,26 @@
+household_id,guest_id,rsvp_status,name,address,email,phone
+H001,G001,attending,Maya Thornfield,"12 Sample Lane, Austin, TX 78701",maya.thornfield@example.com,512-555-0101
+H001,G002,attending,Owen Thornfield,"12 Sample Lane, Austin, TX 78701",owen.thornfield@example.com,512-555-0102
+H001,G003,attending,Lily Thornfield,"12 Sample Lane, Austin, TX 78701",,
+H002,G004,attending,Priya Raman,"48 Placeholder Ave, Apt 3B, Seattle, WA 98101",priya.raman@example.com,206-555-0103
+H002,G005,declined,Arjun Raman,"48 Placeholder Ave, Apt 3B, Seattle, WA 98101",arjun.raman@example.com,206-555-0104
+H003,G006,pending,Carlos Villanueva,"305 Mockingbird Test Rd, Miami, FL 33101",carlos.villanueva@example.com,305-555-0105
+H003,G007,pending,Elena Villanueva,"305 Mockingbird Test Rd, Miami, FL 33101",elena.villanueva@example.com,305-555-0106
+H003,G008,pending,Mateo Villanueva,"305 Mockingbird Test Rd, Miami, FL 33101",,
+H003,G009,pending,Sofia Villanueva,"305 Mockingbird Test Rd, Miami, FL 33101",,
+H004,G010,attending,Grace Okonjo,"77 Example St, Chicago, IL 60601",grace.okonjo@example.com,312-555-0107
+H005,G011,declined,Henry Whitlock,"910 Demo Dr, Denver, CO 80202",henry.whitlock@example.com,303-555-0108
+H005,G012,declined,Ruth Whitlock,"910 Demo Dr, Denver, CO 80202",,303-555-0109
+H006,G013,attending,Mei Zhang,"221 Fictional Blvd, San Francisco, CA 94102",mei.zhang@example.com,415-555-0110
+H006,G014,maybe,Daniel Zhang,"221 Fictional Blvd, San Francisco, CA 94102",daniel.zhang@example.com,415-555-0111
+H007,G015,pending,Aisha Rahmani,"64 Madeup Ct, Unit 9, Boston, MA 02108",aisha.rahmani@example.com,617-555-0112
+H008,G016,attending,Liam O'Connell,"1500 Pretend Pkwy, New York, NY 10001",liam.oconnell@example.com,212-555-0113
+H008,G017,attending,Noah Feldstein,"1500 Pretend Pkwy, New York, NY 10001",noah.feldstein@example.com,212-555-0114
+H009,G018,maybe,Hannah Lindqvist,"33 Imaginary Way, Minneapolis, MN 55401",hannah.lindqvist@example.com,612-555-0115
+H009,G019,maybe,Erik Lindqvist,"33 Imaginary Way, Minneapolis, MN 55401",erik.lindqvist@example.com,612-555-0116
+H010,G020,attending,Kavya Shenoy,"8 Testcase Ter, Atlanta, GA 30303",kavya.shenoy@example.com,404-555-0117
+H010,G021,attending,Rohan Shenoy,"8 Testcase Ter, Atlanta, GA 30303",rohan.shenoy@example.com,404-555-0118
+H010,G022,attending,Anika Shenoy,"8 Testcase Ter, Atlanta, GA 30303",,
+H011,G023,pending,Zoë Marchetti,"419 Dummy Hill Rd, Portland, OR 97201",zoe.marchetti@example.com,
+H012,G024,declined,Samuel Adeyemi-Brooks,"2600 Nowhere Ln, Phoenix, AZ 85004",samuel.adeyemibrooks@example.com,602-555-0119
+H012,G025,attending,Tessa Adeyemi-Brooks,"2600 Nowhere Ln, Phoenix, AZ 85004",tessa.adeyemibrooks@example.com,602-555-0120

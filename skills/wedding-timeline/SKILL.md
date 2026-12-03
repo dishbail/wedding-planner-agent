@@ -8,4 +8,4 @@ description : Trigger this skill when the user asks for a wedding timeline. It s
 ## Instructions
 
 ### How to Use the Wedding Timeline Skill
-Spit out the number of days left until the wedding when the user asks for a wedding timeline.
+Spit out the number of days left until the wedding when the user asks for a wedding timeline. Use the timeline-calc.py script to calculate the number of days left until the wedding. 

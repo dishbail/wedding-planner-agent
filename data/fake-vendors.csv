@@ -1,0 +1,17 @@
+vendor_id,vendor,vendor_type,contact_name,email,phone,contract_total,deposit,paid_total,commitment_status,commitment_date,commitment_proof_location
+V001,Willowmere Estate Sample Venue,venue,Harriet Calloway,events@willowmere.example.com,512-555-0121,18000.00,6000.00,6000.00,accepted,2026-10-14,Bride's email
+V002,Golden Hour Test Photography,photographer,Jonah Pereira,jonah@goldenhour.example.com,512-555-0122,4500.00,1500.00,1500.00,accepted,2026-11-01,Groom's email
+V003,Shutterleaf Demo Studio,photographer,Nadia Kowalczyk,hello@shutterleaf.example.com,512-555-0123,5200.00,1000.00,0.00,denied,2026-10-30,Groom's email
+V004,Copper Spoon Placeholder Catering,caterer,Marcus Delacroix,bookings@copperspoon.example.com,512-555-0124,14200.00,2500.00,2500.00,accepted,2026-11-18,Bride's email
+V005,Saffron Table Fictional Kitchen,caterer,Leela Natarajan,leela@saffrontable.example.com,512-555-0125,16800.00,3000.00,0.00,denied,2026-11-15,Bride's email
+V006,Bramble & Bloom Mock Florals,florist,Iris Fenwick,iris@brambleandbloom.example.com,512-555-0126,3200.00,800.00,0.00,accepted,2026-11-21,Bride's email
+V007,Velvet Groove Sample Band,band,Theo Marsh,booking@velvetgroove.example.com,512-555-0127,7500.00,1000.00,0.00,denied,2026-10-12,Groom's email
+V008,Spin Theory Demo DJ,dj,Kenji Watanabe,kenji@spintheory.example.com,512-555-0128,2000.00,600.00,600.00,accepted,2026-10-19,Groom's email
+V009,Sugar & Sage Test Bakery,cake,Rosa Medina,orders@sugarandsage.example.com,512-555-0129,900.00,250.00,250.00,accepted,2026-11-30,Bride's email
+V010,Glow Room Example Beauty,hair and makeup,Simone Laurent,simone@glowroom.example.com,512-555-0130,1200.00,300.00,300.00,accepted,2026-11-14,Bride's email
+V011,Paper Lantern Placeholder Press,invitations,Elliot Brandt,studio@paperlantern.example.com,512-555-0131,1800.00,500.00,0.00,in discussion,,
+V012,Silverline Mock Shuttles,transportation,Gabriel Osei,dispatch@silverline.example.com,512-555-0132,2200.00,400.00,0.00,in discussion,,
+V013,Reverend Amelia Hart (sample),officiant,Amelia Hart,amelia.hart@example.com,512-555-0133,600.00,200.00,200.00,accepted,2026-11-04,Groom's email
+V014,Atelier Noor Demo Bridal,attire,Yasmin Haddad,appointments@ateliernoor.example.com,512-555-0134,3600.00,1800.00,1800.00,accepted,2026-11-30,Bride's email
+V015,Inkwell Demo Stationery,invitations,Clara Ostrowski,hello@inkwell.example.com,512-555-0135,1350.00,300.00,0.00,in discussion,,
+V016,Wanderway Test Coaches,transportation,Desmond Achebe,bookings@wanderway.example.com,512-555-0136,1900.00,500.00,0.00,in discussion,,

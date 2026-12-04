@@ -1,0 +1,23 @@
+vendor_id,payment_id,amount,payment_date,payment_method,status
+V001,P001,6000.00,2026-10-15,bank transfer,paid
+V001,P002,6000.00,2027-06-10,bank transfer,scheduled
+V001,P003,6000.00,2027-11-10,bank transfer,scheduled
+V002,P004,1500.00,2026-11-02,credit card,paid
+V002,P005,3000.00,2027-11-26,credit card,scheduled
+V004,P006,2500.00,2026-11-20,check,paid
+V004,P007,7500.00,2027-09-10,check,scheduled
+V004,P008,4200.00,2027-11-26,check,scheduled
+V006,P009,800.00,2026-11-28,credit card,overdue
+V006,P010,2400.00,2027-11-26,credit card,scheduled
+V007,P011,1000.00,2026-09-30,bank transfer,paid
+V007,P012,-1000.00,2026-10-12,bank transfer,refunded
+V008,P013,600.00,2026-10-20,credit card,paid
+V008,P014,1400.00,2027-12-03,credit card,scheduled
+V009,P015,250.00,2026-12-01,credit card,paid
+V009,P016,650.00,2027-11-26,credit card,scheduled
+V010,P017,300.00,2026-11-15,cash,paid
+V010,P018,900.00,2027-12-10,cash,scheduled
+V013,P019,200.00,2026-11-05,check,paid
+V013,P020,400.00,2027-12-10,check,scheduled
+V014,P021,1800.00,2026-12-01,credit card,paid
+V014,P022,1800.00,2027-08-01,credit card,scheduled
